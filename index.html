@@ -1,71 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drop Down | Mind your sleeves</title>
+<meta name="description" content="A burger page where every layer falls into place as you scroll, and then somebody takes a bite.">
+<link rel="icon" href="img/one.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Drop Down</a>
+  <nav aria-label="Main"><a href="#make">Stack</a><a href="#menu">Menu</a><a href="#about">Kitchen</a><a href="#find">Late</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>Mind your</i></span> <span><i>sleeves</i></span></h1>
+  <svg class="hb" viewBox="0 0 400 520" role="img" aria-label="A burger with cheese, tomato and salad"><g transform="translate(200 470)"><g class='hl' style=--i:0><path d="M-138-40Q0-30 138-40V-20Q138 0 108 0H-108Q-138 0-138-20Z" fill="#e39a3b"/><path d="M-110-8H110" stroke="#c47a22" stroke-width="7" stroke-linecap="round"/></g></g><g transform="translate(200 432)"><g class='hl' style=--i:1><path d="M-130-8H130Q136 2 120 4Q110 24 98 4H20Q10 30-4 4H-80Q-90 18-102 4H-122Q-136 2-130-8Z" fill="#ff7f9d"/></g></g><g transform="translate(200 425)"><g class='hl' style=--i:2><path d="M-156-8Q-140-26-116-14Q-92-26-70-14Q-46-26-22-14Q2-26 26-14Q50-26 74-14Q98-26 122-14Q146-26 156-8Q140 14 116 2Q92 14 70 2Q46 14 22 2Q-2 14-26 2Q-50 14-74 2Q-98 14-122 2Q-146 14-156-8Z" fill="#6cc24a"/></g></g><g transform="translate(200 410)"><g class='hl' style=--i:3><rect x="-146" y="-38" width="292" height="40" rx="19" fill="#6d3420"/><g fill="#4c2010"><circle cx="-90" cy="-20" r="6"/><circle cx="-30" cy="-14" r="5"/><circle cx="34" cy="-24" r="6"/><circle cx="96" cy="-14" r="5"/></g></g></g><g transform="translate(200 376)"><g class='hl' style=--i:4><path d="M-146-12H146L104 18L70-2L26 28L-18-2L-74 20L-108-2Z" fill="#ffc531"/></g></g><g transform="translate(200 367)"><g class='hl' style=--i:5><rect x="-134" y="-17" width="130" height="18" rx="8" fill="#f04a35"/><rect x="6" y="-17" width="130" height="18" rx="8" fill="#f04a35"/><path d="M-116-8H-24M24-8H118" stroke="#ff8b78" stroke-width="4" stroke-linecap="round"/></g></g><g transform="translate(200 352)"><g class='hl' style=--i:6><rect x="-120" y="-11" width="74" height="11" rx="5" fill="#d9a6e8"/><rect x="-36" y="-11" width="74" height="11" rx="5" fill="#f3dcf9"/><rect x="48" y="-11" width="74" height="11" rx="5" fill="#d9a6e8"/></g></g><g transform="translate(200 342)"><g class='hl' style=--i:7><path d="M-140 0Q-146-98 0-104Q146-98 140 0Q0 14-140 0Z" fill="#e39a3b"/><path d="M-112-34Q-96-84-30-90" fill="none" stroke="#f5bd66" stroke-width="12" stroke-linecap="round"/><g fill="#fff0cf"><ellipse cx="-40" cy="-66" rx="9" ry="5"/><ellipse cx="8" cy="-82" rx="9" ry="5"/><ellipse cx="54" cy="-64" rx="9" ry="5"/><ellipse cx="86" cy="-38" rx="9" ry="5"/><ellipse cx="14" cy="-46" rx="9" ry="5"/><ellipse cx="-78" cy="-36" rx="9" ry="5"/></g></g></g></svg>
+  <div class="say"><p>Eight good things in paper. Eat over the plate, not over the shirt.</p><a class="btn" href="#menu">See the menu</a></div>
+</div></section>
 
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-        
-        <!-- ===== CSS ===== -->
-        <link rel="stylesheet" href="assets/css/styles.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="40 104 520 460"><ellipse cx="300" cy="536" rx="250" ry="26" fill="#c22a1d"/><ellipse cx="300" cy="526" rx="230" ry="22" fill="#fff6e6"/><g id="bg"><g id="sq"><g transform="translate(300 510) scale(1.24 1)"><g class="dl"><path d="M-138-40Q0-30 138-40V-20Q138 0 108 0H-108Q-138 0-138-20Z" fill="#e39a3b"/><path d="M-110-8H110" stroke="#c47a22" stroke-width="7" stroke-linecap="round"/></g></g><g transform="translate(300 472) scale(1.24 1)"><g class="dl"><path d="M-130-8H130Q136 2 120 4Q110 24 98 4H20Q10 30-4 4H-80Q-90 18-102 4H-122Q-136 2-130-8Z" fill="#ff7f9d"/></g></g><g transform="translate(300 465) scale(1.24 1)"><g class="dl"><path d="M-156-8Q-140-26-116-14Q-92-26-70-14Q-46-26-22-14Q2-26 26-14Q50-26 74-14Q98-26 122-14Q146-26 156-8Q140 14 116 2Q92 14 70 2Q46 14 22 2Q-2 14-26 2Q-50 14-74 2Q-98 14-122 2Q-146 14-156-8Z" fill="#6cc24a"/></g></g><g transform="translate(300 450) scale(1.24 1)"><g class="dl"><rect x="-146" y="-38" width="292" height="40" rx="19" fill="#6d3420"/><g fill="#4c2010"><circle cx="-90" cy="-20" r="6"/><circle cx="-30" cy="-14" r="5"/><circle cx="34" cy="-24" r="6"/><circle cx="96" cy="-14" r="5"/></g></g></g><g transform="translate(300 416) scale(1.24 1)"><g class="dl"><path d="M-146-12H146L104 18L70-2L26 28L-18-2L-74 20L-108-2Z" fill="#ffc531"/></g></g><g transform="translate(300 407) scale(1.24 1)"><g class="dl"><rect x="-134" y="-17" width="130" height="18" rx="8" fill="#f04a35"/><rect x="6" y="-17" width="130" height="18" rx="8" fill="#f04a35"/><path d="M-116-8H-24M24-8H118" stroke="#ff8b78" stroke-width="4" stroke-linecap="round"/></g></g><g transform="translate(300 392) scale(1.24 1)"><g class="dl"><rect x="-120" y="-11" width="74" height="11" rx="5" fill="#d9a6e8"/><rect x="-36" y="-11" width="74" height="11" rx="5" fill="#f3dcf9"/><rect x="48" y="-11" width="74" height="11" rx="5" fill="#d9a6e8"/></g></g><g transform="translate(300 382) scale(1.24 1)"><g class="dl"><path d="M-140 0Q-146-98 0-104Q146-98 140 0Q0 14-140 0Z" fill="#e39a3b"/><path d="M-112-34Q-96-84-30-90" fill="none" stroke="#f5bd66" stroke-width="12" stroke-linecap="round"/><g fill="#fff0cf"><ellipse cx="-40" cy="-66" rx="9" ry="5"/><ellipse cx="8" cy="-82" rx="9" ry="5"/><ellipse cx="54" cy="-64" rx="9" ry="5"/><ellipse cx="86" cy="-38" rx="9" ry="5"/><ellipse cx="14" cy="-46" rx="9" ry="5"/><ellipse cx="-78" cy="-36" rx="9" ry="5"/></g></g></g><g id="fl"><path d="M300 300V130" stroke="#7a4a22" stroke-width="7"/><path d="M303 134H376L356 158L376 182H303Z" fill="#2b1410"/></g></g><g id="bi" fill="#ffb52e"><circle cx="500" cy="372" r="40"/><circle cx="470" cy="418" r="44"/><circle cx="480" cy="478" r="42"/><rect x="484" y="326" width="80" height="190"/></g></g><g id="cr" fill="#e39a3b"><circle cx="470" cy="506" r="6"/><circle cx="504" cy="520" r="8"/><circle cx="440" cy="524" r="5"/><circle cx="530" cy="508" r="4"/></g></svg></div>
+  <div><h2>From the bottom up</h2><ol id="steps">
+    <li><h3>Bun, sauce, salad</h3><p>The salad is there so your mother is happy.</p></li>
+    <li><h3>The big part</h3><p>Cheese goes on while it is hot. We are not animals.</p></li>
+    <li><h3>Hat on</h3><p>A little flag, so nobody gets lost.</p></li>
+    <li><h3>Bye</h3><p>That was fourteen minutes of work.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <title>Responsive menu dropdown</title>
-    </head>
-    <body>
-        <header class="header">
-            <a href="#" class="header__logo">Clay</a>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things in paper</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-            <i class='bx bx-menu header__toggle' id="header-toggle"></i>
-
-            <nav class="nav" id="nav-menu">
-                <div class="nav__content bd-grid">
-                    <a href="" class="nav__perfil">
-                        <div class="nav__img">
-                            <img src="assets/img/perfil.jpg" alt="">
-                        </div>
-                        
-                        <div>
-                            <span class="nav__name">Clay</span>
-                            <span class="nav__name">Mitchell</span>
-                        </div>
-                    </a>
-    
-                    <div class="nav__menu">
-                        <ul class="nav__list">
-                            <li class="nav__item"><a href="#" class="nav__link active">Home</a></li>
-    
-                            <li class="nav__item dropdown">
-                                <a href="#" class="nav__link dropdown__link">About <i class='bx bx-chevron-down dropdown__icon'></i></a>
-                                    
-    
-                                <ul class="dropdown__menu">
-                                    <li class="dropdown__item"><a href="#" class="nav__link">About me</a></li>
-                                    <li class="dropdown__item"><a href="#" class="nav__link">Location</a></li>
-                                    <li class="dropdown__item"><a href="#" class="nav__link">Studies</a></li>
-                                </ul>
-                            </li>
-    
-                            <li class="nav__item"><a href="#" class="nav__link">Skills</a></li>
-
-                            <li class="nav__item dropdown">
-                                <a href="#" class="nav__link dropdown__link">Works <i class='bx bx-chevron-down dropdown__icon'></i></a>
-                                    
-    
-                                <ul class="dropdown__menu">
-                                    <li class="dropdown__item"><a href="#" class="nav__link">Recent jobs</a></li>
-                                    <li class="dropdown__item"><a href="#" class="nav__link">Better jobs</a></li>
-                                    <li class="dropdown__item"><a href="#" class="nav__link">Work Awards</a></li>
-                                </ul>
-                            </li>
-
-                            <li class="nav__item"><a href="#" class="nav__link">Contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-        </header>
-
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">One stove, two cooks</h2><p class="rise">Nadia does the meat and Joe does everything else. They have not agreed about onions since we opened.</p><p class="rise">The buns come at five in the morning from the baker across the road. You can smell them. That is why the queue starts at five.</p></div>
+  <div class="pic2 rise"><img src="img/two.webp" alt="A burger with two layers of meat and cheese" width="512" height="431" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/chips.webp" alt="A red bag of chips" width="455" height="501" loading="lazy"></div>
+  <div><h2 class="rise">Is it still open?</h2><p class="rise">If the red light is on, yes. If the red light is off but you can hear music, knock.</p><p class="rise"><a class="btn" href="#menu">Choose a burger</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(29vw,464px)"><span style="--i:0">N</span><span style="--i:1">a</span><span style="--i:2">p</span><span style="--i:3">k</span><span style="--i:4">i</span><span style="--i:5">n</span><span style="--i:6">!</span></p><div class="wrap foot"><p>No, the other side. Still there. Got it.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

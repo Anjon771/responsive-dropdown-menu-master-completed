@@ -1,7 +1,20 @@
-# Responsive Dropdown Menu
-## [Watch it on youtube](https://youtu.be/_cUM13VUw8U)
-### Responsive Dropdown Menu
-Beautiful and clean responsive navigation bar includes a beautiful drop-down side menu in the mobile version that contains a profile image, personal data, drop-down links, and in the desktop version a sticky header with all the above elements.
+# Drop Down
 
-Don't forget to join the channel for more videos like this.
-[Bedimcode](https://www.youtube.com/c/Bedimcode)
+a burger website where every layer falls into place and then somebody takes a bite It works on phones and computers.
+
+Redesigned by [Anjon](https://github.com/Anjon771).
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Responsive Dropdown Menu The page, styles and scripts were rewritten; the images come from the original.
